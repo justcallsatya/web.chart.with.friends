@@ -27,7 +27,7 @@ form.addEventListener("submit", async (event) => {
   if (!configured) return setGateStatus("Add your Supabase URL and anon key in app.js first.");
   nickname = $("nickname").value.trim();
   const code = $("room-code").value.trim();
-  if (!nickname || code.length < 10) return setGateStatus("Enter a name and a room code of at least 10 characters.");
+  if (!nickname || code.length < 5) return setGateStatus("Enter a name and a room code of at least 10 characters.");
   setGateStatus("Opening your private room…");
   $("enter-button").disabled = true;
   try {
