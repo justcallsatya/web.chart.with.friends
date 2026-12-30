@@ -1,8 +1,8 @@
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
 // Paste your Supabase project values here after creating the project.
-const SUPABASE_URL = https://wzhmaeoarphnsydzupvb.supabase.co;
-const SUPABASE_ANON_KEY = sb_publishable_XQw5pHdBaqhNfhooYbFElw_bjZB1GqR;
+const SUPABASE_URL = "https://wzhmaeoarphnsydzupvb.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_XQw5pHdBaqhNfhooYbFElw_bjZB1GqR";
 
 const $ = (id) => document.getElementById(id);
 const gate = $("gate"), chat = $("chat"), form = $("room-form");
